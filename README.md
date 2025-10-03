@@ -20,10 +20,20 @@ It’s typically recommended to use virtual environments when working with speci
 All dependencies will be installed for the project; proceed.
 
 #### Running the code
-You can run the code using;
+You can run the code using:
 ```
 $ python comparison.py
 ```
+
+To run the comparison for a different date (any day in the current or a previous month), provide the `--date` argument:
+```
+$ python comparison.py --date 2024-02-15
+```
+
+When you supply a custom date, the script compares cumulative spending up to that day against the same point in the previous month. If no date is provided, the script uses today.
+
+The resulting chart highlights the current month’s spending to the chosen date, shows a faded projection for any spending that happens later in the month, and plots the previous month for context. The summary text in the upper-left corner always reflects the actual spending up to the comparison date only.
+
 ## Result
 The final graph looks like this -- not pretty but has all the information needed.
 <img width="500" alt="2024-03-06-cumulative_spending_comparison" src="https://github.com/micklynch/lunchmoney/assets/37063953/02f7fe2b-f09f-403d-bd03-bc4f77a33f44">
