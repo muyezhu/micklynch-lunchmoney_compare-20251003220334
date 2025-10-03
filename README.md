@@ -24,8 +24,13 @@ You can run the code using;
 ```
 $ python comparison.py
 ```
+By default, this will compare spending up to today's date. You can also provide a specific date to run the comparison for a past period:
+```
+$ python comparison.py --date YYYY-MM-DD
+```
+
 ## Result
-The final graph looks like this -- not pretty but has all the information needed.
+The final graph looks like this -- not pretty but has all the information needed. The plot now includes a faded line to indicate projected spending for the remainder of the month, based on scheduled or cleared transactions. This future data is for visualization only and is not included in the spending comparison calculation shown in the text.
 <img width="500" alt="2024-03-06-cumulative_spending_comparison" src="https://github.com/micklynch/lunchmoney/assets/37063953/02f7fe2b-f09f-403d-bd03-bc4f77a33f44">
 
 * [ ] Need to align the days of the month better, currently the x-axis are the dates from the previous month. This causes slight visualization issue when months have different dates (e.g. Feb & Mar)
